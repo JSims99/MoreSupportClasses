@@ -1,0 +1,182 @@
+Items: {
+	PriestSoul: {
+		DisplayName: Priest Soul
+		Tooltip: Gives 5% Bonus Healing and 10% Bonus Holy Damage
+	}
+
+	HolyTestStaff: {
+		DisplayName: Holy Test Staff
+		Tooltip: ""
+	}
+
+	NovicesLifestealBlade: {
+		DisplayName: Novices Lifesteal Blade
+		Tooltip: ""
+	}
+
+	HealingTestItem: {
+		DisplayName: Healing Test Item
+		Tooltip: ""
+	}
+}
+
+DamageClasses.HolyDamageClass.DisplayName: Holy Damage
+
+Keybinds: {
+	"Clear Target.DisplayName": Clear  Target
+	"Ability Slot 2.DisplayName": Ability  Slot 2
+	"Ability Slot 1.DisplayName": Ability  Slot 1
+	"Ability Slot 3.DisplayName": Ability  Slot 3
+	"Ability Slot 4.DisplayName": Ability  Slot 4
+}
+
+Configs: {
+	UIConfig: {
+		DisplayName: U I Config
+
+		Opacity: {
+			Label: Opacity
+			Tooltip: ""
+		}
+
+		ResetWindowPosition: {
+			Label: Reset Window Position
+			Tooltip: ""
+		}
+
+		Headers: {
+			PartyWindow: Party Window Header
+			AbilityBar: Ability Bar Header
+		}
+
+		PartyWidth: {
+			Label: Party Width
+			Tooltip: ""
+		}
+
+		VisibleSlots: {
+			Label: Visible Slots
+			Tooltip: ""
+		}
+
+		ClickThrough: {
+			Label: Click Through
+			Tooltip: ""
+		}
+
+		AutoPlace: {
+			Label: Auto Place
+			Tooltip: ""
+		}
+
+		PartyLocked: {
+			Label: Party Locked
+			Tooltip: ""
+		}
+
+		Theme: {
+			Label: Theme
+			Tooltip: ""
+		}
+
+		Sort: {
+			Label: Sort
+			Tooltip: ""
+		}
+
+		VisionMode: {
+			Label: Vision Mode
+			Tooltip: ""
+		}
+
+		Health: {
+			Label: Health
+			Tooltip: ""
+		}
+
+		Mana: {
+			Label: Mana
+			Tooltip: ""
+		}
+
+		Shield: {
+			Label: Shield
+			Tooltip: ""
+		}
+
+		HotbarSize: {
+			Label: Hotbar Size
+			Tooltip: ""
+		}
+
+		HotbarGap: {
+			Label: Hotbar Gap
+			Tooltip: ""
+		}
+
+		HotbarOpacity: {
+			Label: Hotbar Opacity
+			Tooltip: ""
+		}
+
+		HotbarLocked: {
+			Label: Hotbar Locked
+			Tooltip: ""
+		}
+
+		HotbarAutoPlace: {
+			Label: Hotbar Auto Place
+			Tooltip: ""
+		}
+
+		HotbarClickThrough: {
+			Label: Hotbar Click Through
+			Tooltip: ""
+		}
+
+		HotbarKeyLabels: {
+			Label: Hotbar Key Labels
+			Tooltip: ""
+		}
+
+		HotbarTheme: {
+			Label: Hotbar Theme
+			Tooltip: ""
+		}
+
+		HotbarX: {
+			Label: Hotbar X
+			Tooltip: ""
+		}
+
+		HotbarY: {
+			Label: Hotbar Y
+			Tooltip: ""
+		}
+
+		Migrated: {
+			Label: Migrated
+			Tooltip: ""
+		}
+
+		SettingsWidth: {
+			Label: Settings Width
+			Tooltip: ""
+		}
+
+		SettingsHeight: {
+			Label: Settings Height
+			Tooltip: ""
+		}
+
+		SettingsX: {
+			Label: Settings X
+			Tooltip: ""
+		}
+
+		SettingsY: {
+			Label: Settings Y
+			Tooltip: ""
+		}
+	}
+}
